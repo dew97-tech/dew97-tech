@@ -1,6 +1,6 @@
 # David Dew Mallick
 
-Software engineer building AI-driven SaaS backends, cloud pipelines, and data-heavy web products with Laravel and AWS.
+Intermediate Software engineer building AI-driven SaaS backends, cloud pipelines, and data-heavy web products with Laravel and AWS.
 
 ```text
 role        Software Engineer at JB Connect Ltd.
