@@ -3,7 +3,7 @@
 Intermediate Software engineer building AI-driven SaaS backends, cloud pipelines, and data-heavy web products with Laravel and AWS.
 
 ```text
-role        Software Engineer at JB Connect Ltd.
+role        Intermediate Software Engineer at JB Connect Ltd.
 focus       AI-driven SaaS / Laravel / AWS
 stack       TypeScript · React · Next.js · Laravel · Node.js · Python · AWS
 data        PostgreSQL · MySQL · Redis
